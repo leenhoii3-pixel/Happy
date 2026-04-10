@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>index.html</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #fff8f0;
+      transition: background-color 0.5s ease;
+    }
+    h1 {
+      color: #ff6b6b;
+    }
+    #secret {
+      display: none;
+      margin-top: 20px;
+      font-size: 22px;
+      color: red;
+      font-weight: bold;
+    }
+    input {
+      padding: 10px;
+      font-size: 16px;
+    }
+    button {
+      padding: 10px 15px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>  <h1>인생은 행복함의 연속!</h1>  <div>
+    <input type="password" id="password" placeholder="비밀번호 입력">
+    <button onclick="checkPassword()">확인</button>
+  </div>  <div id="secret">[인생을 자살충동과 우울함의 연속]</div>  <script>
+    function checkPassword() {
+      const input = document.getElementById('password').value;
+      if (input === '20134') {
+        document.body.style.backgroundColor = '#000';
+        document.getElementById('secret').style.display = 'block';
+      } else {
+        alert('비밀번호 틀림! 😜');
+      }
+    }
+  </script></body>
+</html>
